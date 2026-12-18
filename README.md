@@ -224,8 +224,8 @@ MIT. Original code; not derived from any AGPL project.
 
 ---
 
-**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
 
 教學文章：[我自己做了一個 Obsidian 中文語音朗讀外掛](https://www.techhanlin.tw/obsidian-chinese-tts-hans-tw-tts/)
 
-**Author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and key contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
+**Author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
